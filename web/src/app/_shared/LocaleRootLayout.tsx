@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { DM_Mono, DM_Sans, Newsreader } from "next/font/google";
+import { DM_Mono, DM_Sans, Mulish, Newsreader } from "next/font/google";
 import localFont from "next/font/local";
 
 import type { Locale } from "@/content/i18n";
@@ -18,14 +18,14 @@ const dmMono = DM_Mono({
 
 const newsreader = Newsreader({
   variable: "--font-newsreader",
-  // 300/500 cobriam --font-weight-editorial-light/medium, mas faltava o
-  // 400 (--font-weight-editorial-regular) — usado em vários títulos
-  // (Brands, Capabilities, etc.). Sem o peso 400 carregado, o navegador
-  // sintetiza a partir do 300 mais próximo, deixando esses títulos mais
-  // finos que o Figma (achado do Deiver comparando screenshots lado a
-  // lado em 28/09/2026).
   weight: ["200", "300", "400", "500"],
   style: ["normal", "italic"],
+  subsets: ["latin"],
+});
+
+const mulish = Mulish({
+  variable: "--font-mulish",
+  weight: "300",
   subsets: ["latin"],
 });
 
@@ -70,7 +70,7 @@ export function LocaleRootLayout({
   return (
     <html
       lang={locale === "pt" ? "pt-BR" : "en"}
-      className={`${dmSans.variable} ${dmMono.variable} ${renamor.variable} ${newsreader.variable}`}
+      className={`${dmSans.variable} ${dmMono.variable} ${renamor.variable} ${newsreader.variable} ${mulish.variable}`}
     >
       {/* Extensões como Grammarly injetam atributos no <body> antes do
           React hidratar (data-gr-ext-installed, data-new-gr-c-s-check-
