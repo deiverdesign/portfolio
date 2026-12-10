@@ -113,6 +113,11 @@
      "Lets Build", não pela leitura agregada da página (que funde nomes
      repetidos e esconde overrides por instância). */
   --font-family-editorial: var(--font-newsreader), serif;
+  --font-weight-editorial-extralight: 200;
+  --font-weight-sans-light: 300;
+  /* Footer 2766:4773: type scales against its 1348px content grid. */
+  --font-size-footer-design: 28.2641cqw; /* 381 / 1348 */
+  --font-size-footer-support: 7.9377cqw; /* 107 / 1348 */
   --font-weight-editorial-light: 300;
   --font-weight-editorial-medium: 500;
 
