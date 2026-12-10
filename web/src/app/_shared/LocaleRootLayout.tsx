@@ -24,7 +24,7 @@ const newsreader = Newsreader({
   // sintetiza a partir do 300 mais próximo, deixando esses títulos mais
   // finos que o Figma (achado do Deiver comparando screenshots lado a
   // lado em 28/09/2026).
-  weight: ["300", "400", "500"],
+  weight: ["200", "300", "400", "500"],
   style: ["normal", "italic"],
   subsets: ["latin"],
 });
