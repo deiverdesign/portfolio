@@ -2,49 +2,53 @@
 
 import { useEffect, useRef } from "react";
 import styles from "./FooterV3.module.css";
+import { FOOTER_DESIGN_PATH } from "./footer-design-path";
 
-/** Fit real type to the grid, preserving the font's proportions in both locales. */
+/** Figma 2766:4773, exported text positions in a shared 1348 × 501 grid. */
 export function FooterTagline({ text }: { text: string }) {
-  const ref = useRef<HTMLParagraphElement>(null);
-  const [design, ...rest] = text.split(" ");
+  const supportRef = useRef<SVGTextElement>(null);
+  const [, ...rest] = text.trim().split(/\s+/);
+  const support = rest.join("  ").toUpperCase();
 
   useEffect(() => {
-    const container = ref.current;
-    if (!container) return;
     let disposed = false;
-
-    const fit = () => {
-      if (disposed || !container.clientWidth) return;
-      for (const line of container.children) {
-        const element = line as HTMLElement;
-        const content = element.firstElementChild as HTMLElement;
-        element.style.removeProperty("font-size");
-        const size = parseFloat(getComputedStyle(element).fontSize);
-        const width = content.getBoundingClientRect().width;
-        if (width) element.style.fontSize = `${size * container.clientWidth / width}px`;
-      }
+    const fitTranslation = () => {
+      const line = supportRef.current;
+      if (disposed || !line) return;
+      line.style.removeProperty("font-size");
+      const width = line.getComputedTextLength();
+      // Preserve the Figma size in English; shrink longer translations only.
+      const available = 1348 - 2 * 26.9321;
+      if (width > available) line.style.fontSize = `${107 * available / width}px`;
     };
-
-    const observer = new ResizeObserver(fit);
-    observer.observe(container);
-    void document.fonts.ready.then(fit);
-    document.fonts.addEventListener("loadingdone", fit);
-
+    void document.fonts.ready.then(fitTranslation);
+    document.fonts.addEventListener("loadingdone", fitTranslation);
     return () => {
       disposed = true;
-      observer.disconnect();
-      document.fonts.removeEventListener("loadingdone", fit);
+      document.fonts.removeEventListener("loadingdone", fitTranslation);
     };
-  }, [text]);
+  }, [support]);
 
   return (
-    <p ref={ref} className={styles.tagline}>
-      <span className={styles.taglineDesign}>
-        <span className={styles.taglineText}>{design}</span>
-      </span>{" "}
-      <span className={styles.taglineRest}>
-        <span className={styles.taglineText}>{rest.join(" ")}</span>
-      </span>
-    </p>
+    <svg
+      className={styles.tagline}
+      viewBox="0 0 1348 501"
+      width="1348"
+      height="501"
+      role="img"
+      aria-label={text}
+    >
+      <path d={FOOTER_DESIGN_PATH} className={styles.taglineDesign} />
+      <text
+        ref={supportRef}
+        x="674"
+        y="456.001"
+        textAnchor="middle"
+        xmlSpace="preserve"
+        className={styles.taglineRest}
+      >
+        {support}
+      </text>
+    </svg>
   );
 }
