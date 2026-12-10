@@ -116,6 +116,7 @@
   --font-weight-editorial-extralight: 200;
   --font-weight-sans-light: 300;
   --font-family-footer-support: var(--font-mulish), sans-serif;
+  --font-size-footer-support: 107px; /* Figma SVG coordinate units; scales with its viewBox. */
   --font-weight-editorial-light: 300;
   --font-weight-editorial-medium: 500;
 

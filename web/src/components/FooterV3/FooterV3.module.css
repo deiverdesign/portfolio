@@ -136,7 +136,7 @@
 .taglineRest {
   font-family: var(--font-family-footer-support);
   font-weight: var(--font-weight-sans-light);
-  font-size: 107px;
+  font-size: var(--font-size-footer-support);
   letter-spacing: 0;
 }
 
