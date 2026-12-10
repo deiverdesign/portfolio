@@ -2,6 +2,7 @@ import type { Locale } from "@/content/i18n";
 import { getCopy } from "@/content/site-copy";
 import { HOME_ASSETS } from "@/content/home-assets";
 import { ButtonV3 } from "@/components/ButtonV3/ButtonV3";
+import { FooterTagline } from "./FooterTagline";
 import { IconV3 } from "@/components/IconV3/IconV3";
 import styles from "./FooterV3.module.css";
 
@@ -75,9 +76,7 @@ export function FooterV3({
         <p className={styles.copyright}>{getCopy(locale, "shared.footer.copyright")}</p>
       </div>
 
-      <p className={styles.tagline}>
-        {getCopy(locale, "shared.footer.tagline")}
-      </p>
+      <FooterTagline text={getCopy(locale, "shared.footer.tagline")} />
 
       <div className={styles.blackBar} aria-hidden="true" />
     </footer>

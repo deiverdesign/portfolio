@@ -115,34 +115,42 @@
   color: var(--color-foreground-neutral-default);
 }
 
+/* Figma 2766:4773: 1348px grid, Newsreader 200 at 381px/-16px,
+   supporting sans 300 at 107px. Scale with the grid rather than viewport. */
 .tagline {
-  /* Achado do Deiver em 28/09/2026: faltavam os dois — max-width:1348px
-     (conferido no Figma, node 1821:36925, "Frame 386": mesmo x=176 e
-     width=1348 do .topRow/.metaRow, mas a tagline não tinha nenhum dos
-     dois, então desalinhava com o resto do rodapé em telas largas) e
-     margin-top (o texto ficava colado no copyright acima; o gap real
-     entre os dois frames no Figma é 56px, que bate exato com o token
-     --space-layout-200). Achado do Deiver em 29/09/2026: o texto deve
-     encostar direto na .blackBar (zero espaço embaixo) — o
-     padding-bottom de 96px era resquício de quando a barra preta não
-     existia ainda nesse componente. */
+  container-type: inline-size;
   max-width: 1348px;
   margin: var(--space-layout-200) auto 0;
-  padding-bottom: 0;
-  font-family: var(--font-family-editorial);
-  font-weight: var(--font-weight-editorial-light);
-  font-size: var(--font-size-display-oversize);
-  line-height: var(--line-height-display-oversize);
+  padding: var(--space-600) 0;
   color: var(--color-foreground-neutral-default);
-  /* padding-bottom:0 zera a CAIXA da linha, mas não o espaço que a fonte
-     reserva abaixo da linha de base pra letras com rabicho (g/y/p) — a
-     Newsreader reserva ~41px disso no tamanho usado aqui, e "Finish" não
-     usa nada disso (medido com canvas.measureText: descida real de
-     ~1.5px, não os ~41px que a caixa da linha reserva). Sem isso a
-     última linha fica visualmente flutuando acima da .blackBar mesmo com
-     padding zerado — achado do Deiver em 29/09/2026, comparando com a
-     print real. -0.208em escala com o font-size (não é um px fixo). */
-  margin-bottom: -0.208em;
+  text-transform: uppercase;
+}
+
+.taglineDesign,
+.taglineRest {
+  display: block;
+  white-space: nowrap;
+}
+
+.taglineDesign {
+  font-family: var(--font-family-editorial);
+  font-weight: var(--font-weight-editorial-extralight);
+  font-size: var(--font-size-footer-design);
+  letter-spacing: -0.04199475em; /* -16 / 381 */
+  line-height: 0.82;
+}
+
+.taglineRest {
+  margin-top: 1.4837cqw; /* 20 / 1348 */
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-sans-light);
+  font-size: var(--font-size-footer-support);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.taglineText {
+  display: inline-block;
 }
 
 .blackBar {
@@ -207,19 +215,6 @@
     align-items: flex-start;
     gap: var(--space-600);
     padding: var(--space-500) 0;
-  }
-
-  /* Valor exato do frame Mobile do Figma (node 1925:17690): 53px/54px,
-     agora um token próprio (--font-size-display-oversize por
-     breakpoint em tokens-v3.css) — não é o --font-size-editorial-title
-     (40/52px) que eu tinha reaproveitado "até confirmar". O tablet usa
-     um valor bem maior e diferente (108px, node 2262:66323) — não é o
-     mesmo token reaproveitado pros dois. */
-  .tagline {
-    font-size: var(--font-size-display-oversize);
-    line-height: var(--line-height-display-oversize);
-    /* Mesmo achado do desktop (29/09/2026): encosta na .blackBar. */
-    padding-bottom: 0;
   }
 
   .blackBar {
