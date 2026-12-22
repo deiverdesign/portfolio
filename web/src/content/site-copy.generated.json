@@ -3,7 +3,7 @@
   "source": {
     "file": "site-copy.xlsx",
     "sha256": "aa1ce6c714db5c26ebcd075bd9effd255cf76f499f76686fbd42b320f9227cf8",
-    "entryCount": 395,
+    "entryCount": 425,
     "ignoredRows": [
       73
     ]
@@ -2485,22 +2485,22 @@
       "note": "Nome do produto."
     },
     "intuit.hero.summary": {
-      "en": "A financial education product for college students. I built the design system before the product direction was settled, and ran the research that informed which visual direction the team took forward.",
-      "pt": "Um produto de educação financeira para universitários. Construí o design system antes de a direção do produto estar definida e conduzi a pesquisa que orientou qual direção visual o time levou adiante.",
+      "en": "A financial education product for college students. I took part in the discovery, built the design system and led the UI, alongside a Design Lead.",
+      "pt": "Um produto de educação financeira para universitários. Participei do discovery, construí o design system e liderei a UI, ao lado de um Design Lead.",
       "page": "Intuit",
       "section": "Hero",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.title": {
-      "en": "The Foundations Came Before the Answers",
-      "pt": "As fundações vieram antes das respostas",
+      "en": "A Brief Left Open on Purpose",
+      "pt": "Um briefing deixado aberto de propósito",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.p1": {
       "en": "Intuit for Education was meant to help college students relate to money through three connected modules: Track for everyday awareness, Plan for future goals, Learn for financial concepts delivered in context.",
@@ -2512,85 +2512,85 @@
       "note": "Nomes dos módulos mantidos em inglês."
     },
     "intuit.context.p2": {
-      "en": "I joined before the Design Lead, which meant building the system while the product was still deciding what it was. Tokens, color functions, typographic scales, light and dark themes, font scaling — foundations for a product whose direction, tone and visual identity were all still open.",
-      "pt": "Entrei antes do Design Lead, o que significou construir o sistema enquanto o produto ainda decidia o que era. Tokens, funções de cor, escalas tipográficas, temas claro e escuro, escalonamento de fonte: fundações para um produto cuja direção, tom e identidade visual ainda estavam em aberto.",
+      "en": "Intuit wanted to stay relevant to Gen Z and be present when a person first feels money pressure, around 17 or 18. The plan was a free app with paid-product quality, using Intuit's own products under a student license, such as credit score.",
+      "pt": "A Intuit queria continuar relevante para a geração Z e estar presente quando uma pessoa sente pela primeira vez a pressão do dinheiro, por volta dos 17 ou 18 anos. O plano era um app gratuito com qualidade de produto pago, usando produtos da própria Intuit sob uma licença de estudante, como o score de crédito.",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
       "figma": "abrir",
-      "note": "EN corrigido para grafia americana no Figma (colour → color)."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.p3": {
-      "en": "That is the constraint the whole project ran on. A system built too tightly around an unsettled direction breaks the moment the direction moves. Built too loosely, it stops being a system at all.",
-      "pt": "Essa foi a restrição sobre a qual o projeto inteiro rodou. Um sistema amarrado demais a uma direção indefinida quebra no momento em que a direção muda. Solto demais, ele deixa de ser um sistema.",
+      "en": "The brief was to help students feel better about money. That could mean budgeting, mindset or learning, and the people building it were not the people it was for. We started with three assumptions we later had to revise: that Gen Z lives on TikTok, that first-years struggle most because they are still learning, and that mandatory lessons and badges bring people back.",
+      "pt": "O briefing era ajudar universitários a se sentirem melhor com dinheiro. Isso podia significar orçamento, mentalidade ou aprendizado, e quem construía o produto não era o público dele. Partimos de três suposições que depois tivemos de revisar: que a geração Z vive no TikTok, que quem está nos primeiros anos sofre mais porque ainda está aprendendo, e que lições obrigatórias e emblemas fazem as pessoas voltarem.",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.role": {
-      "en": "·Product Designer\n·Design system and research, alongside a Design Lead",
-      "pt": "·Product Designer\n·Design system e pesquisa, ao lado de um Design Lead",
+      "en": "·Product Designer\n·Discovery, design system and UI lead, alongside a Design Lead",
+      "pt": "·Product Designer\n·Discovery, design system e liderança da UI, ao lado de um Design Lead",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.collab": {
-      "en": "Design Lead, PM, and Intuit stakeholders",
-      "pt": "Design Lead, PM e stakeholders da Intuit",
+      "en": "Design Lead, Tech Lead, PM, Intuit stakeholders and Intuit's tech team",
+      "pt": "Design Lead, Tech Lead, PM, stakeholders da Intuit e o time técnico da Intuit",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.title": {
-      "en": "Building a System for a Product Still Deciding What It Was",
-      "pt": "Construindo um sistema para um produto que ainda decidia o que era",
+      "en": "Decisions That Shaped the Product",
+      "pt": "Decisões que moldaram o produto",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.title": {
-      "en": "Build the Foundations Before the Direction Was Settled",
-      "pt": "Construir as fundações antes de a direção estar definida",
+      "en": "Take Out the Pressure Mechanics",
+      "pt": "Tirar os mecanismos de pressão",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.problem": {
-      "en": "The team needed a stable base to design against, but every visual and tonal question the base would normally answer was still open. Waiting meant designing screens with no system; committing early meant hard-coding a direction that hadn't been chosen.",
-      "pt": "O time precisava de uma base estável para desenhar, mas todas as questões visuais e de tom que essa base normalmente responderia ainda estavam em aberto. Esperar significava desenhar telas sem sistema; se comprometer cedo significava cravar uma direção que ainda não tinha sido escolhida.",
+      "en": "We had drawn badges and mandatory lessons, as most learning products do. Interviews pointed to anxiety as the main pain, and students said they didn't want one more thing taking their time.",
+      "pt": "Tínhamos desenhado emblemas e lições obrigatórias, como a maioria dos produtos de aprendizado. As entrevistas apontaram a ansiedade como a principal dor, e os estudantes diziam que não queriam mais uma coisa tomando o tempo deles.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.proposal": {
-      "en": "I built the layer that doesn't depend on the answer: tokens and color functions rather than colors, typographic scales rather than type choices, theme and font-scaling structure rather than a theme. The decisions that were still open stayed open, as values the system could take.",
-      "pt": "Construí a camada que não depende da resposta: tokens e funções de cor em vez de cores, escalas tipográficas em vez de escolhas de fonte, estrutura de tema e de escalonamento de fonte em vez de um tema. As decisões em aberto continuaram em aberto, como valores que o sistema podia receber.",
+      "en": "We removed both. A small reward stayed: a plant that grows with each chapter, in any module and any order. A quiet note at the end of a module shows its size, with no text pushing the student, and notifications stay calm: no streak warnings, no countdowns.",
+      "pt": "Tiramos os dois. Ficou uma pequena recompensa: uma planta que cresce a cada capítulo, em qualquer módulo e em qualquer ordem. Uma nota discreta no fim do módulo mostra o tamanho dela, sem texto empurrando o estudante, e as notificações ficam calmas: sem aviso de sequência perdida, sem contagem regressiva.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": "EN corrigido para grafia americana no Figma."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.argument": {
-      "en": "A design system's job in an unsettled project isn't to decide — it's to hold the shape of the decision until it's made. That is what let the product absorb a visual direction it hadn't chosen, months later, without rebuilding.",
-      "pt": "O papel de um design system num projeto indefinido não é decidir, é segurar o formato da decisão até ela ser tomada. Foi isso que permitiu ao produto absorver, meses depois, uma direção visual que ele não tinha escolhido, sem reconstruir nada.",
+      "en": "A product for anxious students shouldn't add pressure to teach them about money. What we gave up is a proven way to bring people back.",
+      "pt": "Um produto para estudantes ansiosos não deveria somar pressão para ensinar sobre dinheiro. O que abrimos mão foi de uma forma comprovada de fazer as pessoas voltarem.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.2.title": {
       "en": "Design Three Modules as One Experience",
@@ -2602,40 +2602,40 @@
       "note": null
     },
     "intuit.decisions.2.problem": {
-      "en": "Track, Plan and Learn were three different intents — what happened today, what you want later, and what you need to understand. Designed separately they would read as three products sharing a login.",
+      "en": "Track, Plan and Learn were three different intents: what happened today, what you want later, and what you need to understand. Designed separately they would read as three products sharing a login.",
       "pt": "Track, Plan e Learn eram três intenções diferentes: o que aconteceu hoje, o que você quer para depois e o que você precisa entender. Desenhados separadamente, pareceriam três produtos dividindo um login.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: sem travessões, contribuição esclarecida, tom da pesquisa reduzido. PT pendente."
     },
     "intuit.decisions.2.proposal": {
-      "en": "I designed across all three against the same system, so spending in Track could surface a goal in Plan, and a goal could surface the Learn moment relevant to it — a single hierarchy rather than three navigations.",
+      "en": "I designed across all three against the same system, so spending in Track could surface a goal in Plan, and a goal could surface the Learn moment relevant to it: a single hierarchy rather than three navigations.",
       "pt": "Desenhei os três sobre o mesmo sistema, para que um gasto no Track pudesse trazer à tona uma meta no Plan, e uma meta pudesse trazer o momento do Learn ligado a ela: uma única hierarquia em vez de três navegações.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: sem travessões, contribuição esclarecida, tom da pesquisa reduzido. PT pendente."
     },
     "intuit.decisions.2.argument": {
-      "en": "The students the product was for don't experience money in modules. Splitting the interface along the team's internal structure would have handed them the organization chart instead of the product.",
-      "pt": "Os estudantes para quem o produto existia não vivem o dinheiro em módulos. Dividir a interface pela estrutura interna do time teria entregado a eles o organograma no lugar do produto.",
+      "en": "The students the product was for don't experience money in modules, and they expect the answer at the moment they need it. Splitting the interface along the team's internal structure would have handed them the organization chart instead of the product.",
+      "pt": "Os estudantes para quem o produto existia não vivem o dinheiro em módulos, e esperam a resposta na hora em que precisam. Dividir a interface pela estrutura interna do time teria entregado a eles o organograma no lugar do produto.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": "EN corrigido para grafia americana no Figma (organisation → organization)."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.eyebrow": {
-      "en": "Research",
-      "pt": "Pesquisa",
+      "en": "Validation",
+      "pt": "Validação",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.title": {
       "en": "The Direction the Team Expected to Win Didn't",
@@ -2656,13 +2656,13 @@
       "note": "Legenda de imagem. Corrigido no Figma (25/09): quebras de linha sobrando no fim."
     },
     "intuit.research.body": {
-      "en": "We interviewed Gen Z college students, course coordinators and financial aid staff to understand everyday money stress and planning needs. Then, instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze — writing the script, piloting the script itself to check people understood what was being asked, running the study, analyzing it and presenting the results internally.",
-      "pt": "Entrevistamos universitários da Geração Z, coordenadores de curso e equipes de auxílio financeiro para entender o estresse do dia a dia com dinheiro e as necessidades de planejamento. Depois, em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto do próprio roteiro para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente.",
+      "en": "Instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze: writing the script, piloting it to check people understood what was being asked, running the study, analyzing it and presenting the results internally.",
+      "pt": "Em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente.",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": "EN corrigido para grafia americana no Figma (analysing → analyzing)."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.1.name": {
       "en": "Which direction lands with students",
@@ -2674,13 +2674,13 @@
       "note": null
     },
     "intuit.research.1.question": {
-      "en": "Four visual directions — from brutalist to calm and quiet — tested for the line between institutional trust and student authenticity.",
+      "en": "Four visual directions, from brutalist to calm and quiet, tested for the line between institutional trust and student authenticity.",
       "pt": "Quatro direções visuais, do brutalista ao calmo e silencioso, testadas na fronteira entre confiança institucional e autenticidade estudantil.",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: sem travessões, contribuição esclarecida, tom da pesquisa reduzido. PT pendente."
     },
     "intuit.research.1.test": {
       "en": "Unmoderated desirability test in Maze with 18-to-20-year-old college students.",
@@ -2737,22 +2737,22 @@
       "note": null
     },
     "intuit.research.3.name": {
-      "en": "How the product performed in use",
-      "pt": "Como o produto se saiu no uso",
+      "en": "Whether the flows held up once the UI existed",
+      "pt": "Se os fluxos se sustentaram depois que a UI existiu",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.3.question": {
-      "en": "Whether the flows held up once the UI existed.",
-      "pt": "Se os fluxos se sustentavam quando a UI já existia.",
+      "en": "Could students complete the key flows?",
+      "pt": "Os estudantes conseguiam completar os fluxos principais?",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.3.test": {
       "en": "Usability testing in Maze, scripted, run and analyzed in-house.",
@@ -2773,67 +2773,67 @@
       "note": null
     },
     "intuit.research.conclusion": {
-      "en": "The direction changed after it was chosen. A new brand identity arrived from elsewhere in the program. Two more designers joined for visual and motion work; I took the flows and UI. The foundations took the change without being rebuilt.",
-      "pt": "A direção mudou depois de escolhida. Uma nova identidade de marca chegou de outra parte do programa. Mais dois designers entraram para o visual e o motion; eu fiquei com os fluxos e a UI. As fundações absorveram a mudança sem precisar ser reconstruídas.",
+      "en": "The calm direction is consistent with what interviews said about tone.",
+      "pt": "A direção calma é coerente com o que as entrevistas disseram sobre o tom.",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": "EN corrigido para grafia americana no Figma (programme → program)."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.title": {
-      "en": "A System That Survived a Direction It Didn't Choose",
-      "pt": "Um sistema que sobreviveu a uma direção que não escolheu",
+      "en": "What Was Delivered",
+      "pt": "O que foi entregue",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.body": {
-      "en": "The design scope was delivered in full and handed off to engineering. A late change of brand direction was absorbed into the existing foundations rather than restarting them.",
-      "pt": "O escopo de design foi entregue por completo e passado para a engenharia. Uma mudança tardia na direção da marca foi absorvida pelas fundações existentes, sem recomeçá-las.",
+      "en": "The design scope was delivered in full and handed off to engineering. The standalone app did not ship: for reasons internal to the program, parts of the work, including the short-form learning content, were folded into the Intuit for Education site. Because it never reached students, there are no usage metrics.",
+      "pt": "O escopo de design foi entregue por completo e passado para a engenharia. O app independente não foi ao ar: por razões internas ao programa, partes do trabalho, incluindo o conteúdo curto de aprendizado, foram incorporadas ao site Intuit for Education. Como nunca chegou aos estudantes, não há métricas de uso.",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.1": {
-      "en": "Design system foundations built before the direction was settled: tokens, color functions, typographic scales, light and dark themes, font scaling",
-      "pt": "Fundações de design system construídas antes de a direção estar definida: tokens, funções de cor, escalas tipográficas, temas claro e escuro, escalonamento de fonte",
+      "en": "Content and mechanics shaped by interviews: short contextual content, no mandatory lessons or badges, calm notifications, free-entry modules",
+      "pt": "Conteúdo e mecânicas moldados pelas entrevistas: conteúdo curto e contextual, sem lições obrigatórias nem emblemas, notificações calmas, módulos de entrada livre",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.2": {
-      "en": "The majority of product screens across Track, Plan and Learn, designed against that system",
-      "pt": "A maior parte das telas do produto em Track, Plan e Learn, desenhadas sobre esse sistema",
+      "en": "The majority of product screens across Track, Plan and Learn, designed against one system that took a later brand change without a rebuild",
+      "pt": "A maior parte das telas do produto em Track, Plan e Learn, desenhadas sobre um sistema que absorveu uma mudança posterior de identidade de marca sem ser refeito",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.3": {
-      "en": "A visual direction chosen by evidence from the target audience rather than by internal preference",
-      "pt": "Uma direção visual escolhida por evidências do público-alvo, e não por preferência interna",
+      "en": "A visual direction informed by evidence from the target audience",
+      "pt": "Uma direção visual orientada por evidências do público-alvo",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.outcome.4": {
-      "en": "A production file structure — master, default, dark mode, font scaling — organized for engineering handoff",
+      "en": "A production file structure (master, default, dark mode, font scaling) organized for engineering handoff",
       "pt": "Uma estrutura de arquivos de produção (master, default, dark mode, font scaling) organizada para o handoff com a engenharia",
       "page": "Intuit",
       "section": "Outcome",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Nomes das páginas do arquivo mantidos em inglês."
+      "note": "Rodada 22/12/2026: sem travessões, contribuição esclarecida, tom da pesquisa reduzido. PT pendente."
     },
     "intuit.reflection.title": {
       "en": "A Designer's Takeaway",
@@ -2854,13 +2854,13 @@
       "note": null
     },
     "intuit.reflection.body": {
-      "en": "Building foundations before the direction is settled takes judgment calls you can't validate yet — and the test of those calls only arrives when the direction moves.",
-      "pt": "Construir fundações antes de a direção estar definida exige escolhas que você ainda não consegue validar, e o teste dessas escolhas só chega quando a direção muda.",
+      "en": "Here, a new brand identity arrived later in the project and the foundations took it without being rebuilt. Findings from the interviews reached the product the same way, as small changes instead of rework.",
+      "pt": "Aqui, uma nova identidade de marca chegou mais adiante no projeto e as fundações a absorveram sem serem reconstruídas. Os achados das entrevistas chegaram ao produto do mesmo jeito, como pequenas mudanças em vez de retrabalho. E pesquisar fora de casa ensina que entender o sistema não basta: é preciso entender o que ele faz as pessoas planejarem.",
       "page": "Intuit",
       "section": "Reflection",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "shared.case.decision.limitation": {
       "en": "Remaining limitation:",
@@ -3511,13 +3511,13 @@
       "note": "Diferente de shared.cases.intuit.name (\"Intuit\") e de intuit.hero.title (\"Intuit for Education\") — forma específica usada só no hover do card."
     },
     "home.work.intuit.contribution": {
-      "en": "I designed most of Track, Plan, and Learn while helping shape the product’s initial foundations.",
-      "pt": "Desenhei a maior parte do Track, Plan e Learn, além de ajudar a moldar as fundações iniciais do produto.",
+      "en": "I led the UI for Track, Plan and Learn, built the design system and ran the study that picked its visual direction.",
+      "pt": "Liderei a UI de Track, Plan e Learn, construí o design system e conduzi o estudo que escolheu a direção visual.",
       "page": "Home",
       "section": "Selected work",
       "status": "revisar",
       "figma": "https://www.figma.com/design/zpaQNzgjhG5ZKafe2cxnkm/Portfolio-2026?node-id=2262-60988",
-      "note": "Citação em primeira pessoa, hover do card (desktop/tablet)."
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "home.work.intuit.contribution-mobile": {
       "en": "I designed most of this financial-education product for college students.",
@@ -3563,6 +3563,276 @@
       "status": "revisar",
       "figma": "abrir",
       "note": "Antes era um SVG cravado (job-title.svg); virou texto de verdade em 27/09 pra bater com a tipografia real do Figma (Renamor, nao mais mono/uppercase)."
+    },
+    "intuit.findings.eyebrow": {
+      "en": "Research",
+      "pt": "Pesquisa",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.title": {
+      "en": "What Students Told Us",
+      "pt": "O que os estudantes nos contaram",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.body": {
+      "en": "We read the public data, then interviewed college students, course coordinators and financial aid staff, mostly first- and second-years up to about 22. We left out high schoolers: their problems only partly overlap, minors and money add consent complexity, and our access ran through universities.",
+      "pt": "Lemos os dados públicos e depois entrevistamos universitários, coordenadores de curso e a equipe de auxílio financeiro (o financial aid office, setor da universidade que cuida de bolsas e empréstimos), principalmente alunos do primeiro e do segundo ano, até uns 22 anos. Deixamos de fora quem ainda está no ensino médio: os problemas só se sobrepõem em parte, menores de idade e dinheiro trazem questões de consentimento, e nosso acesso vinha pelas universidades.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.label.heard": {
+      "en": "What we heard",
+      "pt": "O que ouvimos",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.label.changed": {
+      "en": "What we did",
+      "pt": "O que fizemos",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.1.heard": {
+      "en": "Money was never the only weight. Students described anxiety about the future, family, fitting in and their degree, and several stopped opening finance tools because they knew they had overspent the day before.",
+      "pt": "O dinheiro nunca era o único peso. Os estudantes descreviam ansiedade com o futuro, a família, o encaixe social e o curso, e vários deixaram de abrir apps de finanças porque sabiam que tinham gastado demais no dia anterior.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.1.changed": {
+      "en": "We took out badges and mandatory lessons, and kept notifications calm.",
+      "pt": "Tiramos emblemas e lições obrigatórias e mantivemos as notificações calmas.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.2.heard": {
+      "en": "Information wasn't the problem. Everything is a search away. Students struggled with whether it applied to them, how much effort it took, and whether anyone could confirm they had it right.",
+      "pt": "A informação não era o problema. Tudo está a uma busca de distância. Os estudantes tinham dificuldade em saber se aquilo valia para o caso deles, quanto esforço custava entender e se alguém podia confirmar que tinham entendido certo.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.2.changed": {
+      "en": "Content became short, personal and tied to the moment it matters.",
+      "pt": "O conteúdo ficou curto, pessoal e ligado ao momento em que importa.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.3.heard": {
+      "en": "Gen Z doesn't live on one platform. Students pieced answers together from short videos, forums, relatives and classmates, and expected the answer when they needed it. Intuit's existing videos were well made but long and detached from that moment.",
+      "pt": "A geração Z não vive em uma plataforma só. Os estudantes montavam respostas com vídeos curtos, fóruns, parentes e colegas, e esperavam a resposta na hora em que precisavam. Os vídeos que a Intuit já tinha eram bem feitos, mas longos e desconectados desse momento.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.3.changed": {
+      "en": "We moved to short videos grouped in modules, with no required order.",
+      "pt": "Passamos para vídeos curtos agrupados em módulos, sem ordem obrigatória.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.4.heard": {
+      "en": "Confidence didn't match practice. Many said their parents had taught them, while financial aid staff told us students often arrive late and treat lump-sum aid as if it lasts longer than it does.",
+      "pt": "A confiança não batia com a prática. Muitos diziam que os pais já tinham ensinado, enquanto a equipe de auxílio financeiro nos contou que os alunos costumam chegar tarde e tratar o dinheiro recebido de uma vez como se durasse mais do que dura.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.4.changed": {
+      "en": "Free entry needed a second route: contextual suggestions for students who don't know what to look for.",
+      "pt": "A entrada livre precisava de uma segunda via: sugestões contextuais para quem não sabe o que procurar.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.5.heard": {
+      "en": "Two students wanted something different. One only follows through with competition; the other prefers a strict sequence.",
+      "pt": "Dois estudantes queriam algo diferente. Um só cumpre algo com competição; o outro prefere uma sequência rígida.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.5.changed": {
+      "en": "We kept the default and added an optional sequential path.",
+      "pt": "Mantivemos o padrão e abrimos um caminho sequencial opcional.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.3.title": {
+      "en": "Learn as Short Modules With Free Entry",
+      "pt": "Learn em módulos curtos, com entrada livre",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.3.problem": {
+      "en": "Intuit's existing videos were well made but long, jargon-heavy and detached from the moment a student needs them.",
+      "pt": "Os vídeos que a Intuit já tinha eram bem feitos, mas longos, cheios de jargão e desconectados do momento em que o estudante precisa deles.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.3.proposal": {
+      "en": "Short videos grouped into modules, with no required order and no placement test, plus a content section inside the app that surfaces a short explanation when something happens in the student's account.",
+      "pt": "Vídeos curtos agrupados em módulos, sem ordem obrigatória e sem teste de nível, mais uma seção de conteúdo dentro do app que mostra uma explicação curta quando algo acontece na conta do estudante.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.3.argument": {
+      "en": "Information is free, so value comes from relevance and context. The cost: students who don't know what they don't know, which is why suggestions are contextual.",
+      "pt": "A informação é gratuita, então o valor está na relevância e no contexto. O custo: estudantes que não sabem o que não sabem, por isso as sugestões são contextuais.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.4.title": {
+      "en": "A Design System Built to Adapt",
+      "pt": "Um design system feito para se adaptar",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.4.problem": {
+      "en": "A design system has to hold up when what the team knows keeps changing.",
+      "pt": "Um design system precisa se sustentar quando o que o time sabe continua mudando.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.4.proposal": {
+      "en": "I created the design system and worked through it with our tech team and Intuit's tech team, while the Design Lead led the conversations with the client. Discovery shaped its first version. Later in the project, a new brand identity arrived from elsewhere in the program and two more designers joined for visual and motion work. I kept leading the UI.",
+      "pt": "Criei o design system e o discuti com o nosso time técnico e com o time técnico da Intuit, enquanto o Design Lead conduzia as conversas com o cliente. O discovery moldou a primeira versão. Mais adiante no projeto, uma nova identidade de marca chegou de outra frente do programa e mais dois designers entraram para o visual e o motion. Eu continuei liderando a UI.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.decisions.4.argument": {
+      "en": "The foundations (tokens, color functions, typographic scales, light and dark themes, font scaling) took the change without being rebuilt.",
+      "pt": "As fundações (tokens, funções de cor, escalas tipográficas, temas claro e escuro, escalonamento de fonte) absorveram a mudança sem serem reconstruídas.",
+      "page": "Intuit",
+      "section": "Decisions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.title": {
+      "en": "What Stayed Open",
+      "pt": "O que ficou em aberto",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.1": {
+      "en": "Whether students would share data gradually, which the product depended on.",
+      "pt": "Se os estudantes compartilhariam dados aos poucos, de que o produto dependia.",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.2": {
+      "en": "Whether showing a credit score helps or feels like a grade.",
+      "pt": "Se mostrar o score de crédito ajuda ou soa como uma nota.",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.3": {
+      "en": "Whether short, contextual content improves understanding or only attention.",
+      "pt": "Se o conteúdo curto e contextual melhora a compreensão ou só a atenção.",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.4": {
+      "en": "Whether the plant motivates without pressure.",
+      "pt": "Se a planta motiva sem pressão.",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.open.5": {
+      "en": "Whether patterns across years of study hold for the same people over time. We did not follow anyone.",
+      "pt": "Se os padrões entre os anos de curso valem para as mesmas pessoas ao longo do tempo. Não acompanhamos ninguém.",
+      "page": "Intuit",
+      "section": "Open questions",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+    },
+    "intuit.findings.contribution": {
+      "en": "The Design Lead and I did the discovery, and the Design Lead ran most of the student interviews. I did the desk research on student loans, credit score and how students relate to money, so we started with context. In the interviews, I helped write the structured part of the guide and asked follow-up questions when something came up that we hadn't mapped.",
+      "pt": "O Design Lead e eu fizemos o discovery, e o Design Lead conduziu a maior parte das entrevistas com estudantes. Fiz a pesquisa de gabinete sobre empréstimos estudantis, score de crédito e a relação dos estudantes com o dinheiro, para começarmos com contexto. Nas entrevistas, ajudei a escrever a parte estruturada do roteiro e fiz perguntas de aprofundamento quando surgia algo que não tínhamos mapeado.",
+      "page": "Intuit",
+      "section": "Findings",
+      "status": "revisar",
+      "figma": "abrir",
+      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     }
   }
 }
