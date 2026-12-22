@@ -2656,13 +2656,13 @@
       "note": "Legenda de imagem. Corrigido no Figma (25/09): quebras de linha sobrando no fim."
     },
     "intuit.research.body": {
-      "en": "Instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze: writing the script, piloting it to check people understood what was being asked, running the study, analyzing it and presenting the results internally.",
-      "pt": "Em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente.",
+      "en": "Intuit gave us room to try different interfaces. Desk research pointed to something fairly obvious: young people attach to how a product looks, and if it looks dated, it can be rejected for that reason alone, as if it were made for their parents. I found this out myself: things I considered young were already dated to them. So instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze: writing the script, piloting it to check people understood what was being asked, running the study, analyzing it and presenting the results internally. The goal was to reduce the uncertainty about which visual would be accepted most.",
+      "pt": "A Intuit nos deu liberdade para testar interfaces diferentes. A pesquisa de gabinete apontou algo meio óbvio: jovens se apegam ao visual de um produto, e se ele parece datado, pode não ser adotado só por isso, como se tivesse sido feito para os pais deles. Eu mesmo descobri que muita coisa que eu achava jovem já era datada para eles. Por isso, em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente. O objetivo era diminuir a incerteza sobre qual visual teria mais aceitação.",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+      "note": "Rodada 22/12/2026: acrescentado o porquê do teste (liberdade criativa, desk research, visual datado)."
     },
     "intuit.research.1.name": {
       "en": "Which direction lands with students",
