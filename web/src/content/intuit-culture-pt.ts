@@ -34,7 +34,7 @@ export const INTUIT_CULTURE_PT = {
         "No Brasil, a universidade pública é gratuita e há programas como ProUni e FIES. Nos EUA, mesmo universidades públicas cobram mensalidade: em 2025-26, a média para quem estuda no próprio estado foi de cerca de US$ 11.950 por ano, e o orçamento total com moradia e outros custos passa de US$ 30.000 (College Board).",
         "Boa parte dos alunos financia o estudo com ajuda do governo. Para isso, o aluno e, em geral, a família preenchem todo ano o FAFSA, um formulário federal gratuito. Depois, cada universidade envia uma carta de oferta (aid offer) com bolsas, auxílios e empréstimos. Os empréstimos podem ser recusados ou aceitos em valor menor, e uma parte dos alunos não sabe disso.",
       ],
-      body: "O financial aid office, setor da universidade que explica tudo isso, é uma peça central do sistema e não tem espelho exato no Brasil. Foi por ele que chegamos aos estudantes.",
+      body: "O financial aid office, setor da universidade que explica tudo isso, é uma peça central do sistema e não tem espelho exato no Brasil. O acesso aos estudantes passava por ele.",
     },
     {
       title: "O número que organiza a vida adulta",
@@ -46,7 +46,7 @@ export const INTUIT_CULTURE_PT = {
     },
     {
       title: "A mesma frase, outro contexto",
-      body: "O “eu mereço” que reconhecemos no Brasil apareceu lá também. Mas os gastos que o acompanham são outros: pedir comida por app (o DoorDash, equivalente ao iFood), sair com amigos, a vida social das irmandades (fraternities e sororities). Reconhecer a frase não bastava. Era preciso entender o custo e o código social de cada gasto.",
+      body: "O “eu mereço” que existe no Brasil apareceu lá também. Mas os gastos que o acompanham são outros: pedir comida por app (o DoorDash, equivalente ao iFood), sair com amigos, a vida social das irmandades (fraternities e sororities). Reconhecer a frase não bastava. Era preciso entender o custo e o código social de cada gasto.",
     },
     {
       title: "A família é um fator, e não uma só",
@@ -57,10 +57,10 @@ export const INTUIT_CULTURE_PT = {
     },
     {
       title: "Termos que parecem de outro idioma",
-      body: "O jargão financeiro já era difícil para um jovem americano. Para quem pesquisa de fora, são duas camadas de tradução. Por isso estudantes, equipe de auxílio financeiro e coordenadores foram nossos intérpretes: eu não tinha como julgar sozinho o que um termo significava na prática.",
+      body: "O jargão financeiro já era difícil para um jovem americano. Para quem pesquisa de fora, são duas camadas de tradução. Por isso estudantes, equipe de auxílio financeiro e coordenadores foram os intérpretes: eu não tinha como julgar sozinho o que um termo significava na prática.",
     },
   ] satisfies IntuitCultureItem[],
   /** Item extra só do PT em "O que ficou em aberto". */
   openExtra:
-    "Se a nossa leitura de um sistema que não é o do nosso país era sempre a certa. Reduzimos o risco com intérpretes locais, mas não o eliminamos.",
+    "Se a leitura de um sistema que não é o do país de quem pesquisa era sempre a certa. Intérpretes locais reduziram o risco, mas não o eliminaram.",
 };

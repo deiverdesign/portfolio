@@ -2521,8 +2521,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.context.p3": {
-      "en": "The brief was to help students feel better about money. That could mean budgeting, mindset or learning, and the people building it were not the people it was for. We started with three assumptions we later had to revise: that Gen Z lives on TikTok, that first-years struggle most because they are still learning, and that mandatory lessons and badges bring people back.",
-      "pt": "O briefing era ajudar universitários a se sentirem melhor com dinheiro. Isso podia significar orçamento, mentalidade ou aprendizado, e quem construía o produto não era o público dele. Partimos de três suposições que depois tivemos de revisar: que a geração Z vive no TikTok, que quem está nos primeiros anos sofre mais porque ainda está aprendendo, e que lições obrigatórias e emblemas fazem as pessoas voltarem.",
+      "en": "The brief was to help students feel better about money. That could mean budgeting, mindset or learning, and the people building it were not the people it was for. The starting assumptions were three, and all three changed: that Gen Z lives on TikTok, that first-years struggle most because they are still learning, and that mandatory lessons and badges bring people back.",
+      "pt": "O briefing era ajudar universitários a se sentirem melhor com dinheiro. Isso podia significar orçamento, mentalidade ou aprendizado, e quem construía o produto não era o público dele. As suposições de partida eram três, e as três mudaram: que a geração Z vive no TikTok, que quem está nos primeiros anos sofre mais porque ainda está aprendendo, e que lições obrigatórias e emblemas fazem as pessoas voltarem.",
       "page": "Intuit",
       "section": "Context",
       "status": "revisar",
@@ -2566,8 +2566,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.problem": {
-      "en": "We had drawn badges and mandatory lessons, as most learning products do. Interviews pointed to anxiety as the main pain, and students said they didn't want one more thing taking their time.",
-      "pt": "Tínhamos desenhado emblemas e lições obrigatórias, como a maioria dos produtos de aprendizado. As entrevistas apontaram a ansiedade como a principal dor, e os estudantes diziam que não queriam mais uma coisa tomando o tempo deles.",
+      "en": "The first designs had badges and mandatory lessons, as most learning products do. Interviews pointed to anxiety as the main pain, and students said they didn't want one more thing taking their time.",
+      "pt": "Os primeiros desenhos tinham emblemas e lições obrigatórias, como a maioria dos produtos de aprendizado. As entrevistas apontaram a ansiedade como a principal dor, e os estudantes diziam que não queriam mais uma coisa tomando o tempo deles.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
@@ -2575,17 +2575,17 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.1.proposal": {
-      "en": "We removed both. A small reward stayed: a plant that grows with each chapter, in any module and any order. A quiet note at the end of a module shows its size, with no text pushing the student, and notifications stay calm: no streak warnings, no countdowns.",
-      "pt": "Tiramos os dois. Ficou uma pequena recompensa: uma planta que cresce a cada capítulo, em qualquer módulo e em qualquer ordem. Uma nota discreta no fim do módulo mostra o tamanho dela, sem texto empurrando o estudante, e as notificações ficam calmas: sem aviso de sequência perdida, sem contagem regressiva.",
+      "en": "Both came out, and notifications stayed calm: no streak warnings, no countdowns. I designed what replaced them: a plant that grows with each chapter, in any module and any order, and a quiet note at the end of a module that shows its size, with no text pushing the student.",
+      "pt": "Os dois saíram, e as notificações ficaram calmas: sem aviso de sequência perdida, sem contagem regressiva. Eu desenhei o que entrou no lugar: uma planta que cresce a cada capítulo, em qualquer módulo e em qualquer ordem, e uma nota discreta no fim do módulo que mostra o tamanho dela, sem texto empurrando o estudante.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+      "note": "Rodada 22/12/2026: ownership explícito (nós decidimos, eu desenhei)."
     },
     "intuit.decisions.1.argument": {
-      "en": "A product for anxious students shouldn't add pressure to teach them about money. What we gave up is a proven way to bring people back.",
-      "pt": "Um produto para estudantes ansiosos não deveria somar pressão para ensinar sobre dinheiro. O que abrimos mão foi de uma forma comprovada de fazer as pessoas voltarem.",
+      "en": "A product for anxious students shouldn't add pressure to teach them about money. The cost is giving up a proven way to bring people back.",
+      "pt": "Um produto para estudantes ansiosos não deveria somar pressão para ensinar sobre dinheiro. O custo é abrir mão de uma forma comprovada de fazer as pessoas voltarem.",
       "page": "Intuit",
       "section": "Key decisions",
       "status": "revisar",
@@ -2656,8 +2656,8 @@
       "note": "Legenda de imagem. Corrigido no Figma (25/09): quebras de linha sobrando no fim."
     },
     "intuit.research.body": {
-      "en": "Intuit gave us room to try different interfaces. Desk research pointed to something fairly obvious: young people attach to how a product looks, and if it looks dated, it can be rejected for that reason alone, as if it were made for their parents. I found this out myself: things I considered young were already dated to them. So instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze: writing the script, piloting it to check people understood what was being asked, running the study, analyzing it and presenting the results internally. The goal was to reduce the uncertainty about which visual would be accepted most.",
-      "pt": "A Intuit nos deu liberdade para testar interfaces diferentes. A pesquisa de gabinete apontou algo meio óbvio: jovens se apegam ao visual de um produto, e se ele parece datado, pode não ser adotado só por isso, como se tivesse sido feito para os pais deles. Eu mesmo descobri que muita coisa que eu achava jovem já era datada para eles. Por isso, em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente. O objetivo era diminuir a incerteza sobre qual visual teria mais aceitação.",
+      "en": "Intuit gave the team room to try different interfaces. Desk research pointed to something fairly obvious: young people attach to how a product looks, and if it looks dated, it can be rejected for that reason alone, as if it were made for their parents. I found this out myself: things I considered young were already dated to them. So instead of arguing about visual direction internally, we tested it. Several designers each produced a distinct direction, and I ran the comparison in Maze: writing the script, piloting it to check people understood what was being asked, running the study, analyzing it and presenting the results internally. The goal was to reduce the uncertainty about which visual would be accepted most.",
+      "pt": "A Intuit deu ao time liberdade para testar interfaces diferentes. A pesquisa de gabinete apontou algo meio óbvio: jovens se apegam ao visual de um produto, e se ele parece datado, pode não ser adotado só por isso, como se tivesse sido feito para os pais deles. Eu mesmo descobri que muita coisa que eu achava jovem já era datada para eles. Por isso, em vez de discutir a direção visual internamente, testamos. Vários designers produziram direções diferentes, e eu conduzi a comparação no Maze: escrevi o roteiro, fiz um piloto para checar se as pessoas entendiam o que estava sendo perguntado, rodei o estudo, analisei e apresentei os resultados internamente. O objetivo era diminuir a incerteza sobre qual visual teria mais aceitação.",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
@@ -2710,13 +2710,13 @@
       "note": null
     },
     "intuit.research.2.question": {
-      "en": "Would participants read the questions the way we intended?",
-      "pt": "Os participantes leriam as perguntas do jeito que pretendíamos?",
+      "en": "Would participants read the questions the way I intended?",
+      "pt": "Os participantes leriam as perguntas do jeito que eu pretendia?",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": null
+      "note": "Rodada 22/12/2026: ownership explícito (nós decidimos, eu desenhei)."
     },
     "intuit.research.2.test": {
       "en": "I piloted the script before running the study.",
@@ -2746,13 +2746,13 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.research.3.question": {
-      "en": "Could students complete the key flows?",
-      "pt": "Os estudantes conseguiam completar os fluxos principais?",
+      "en": "Could students complete the key flows I designed?",
+      "pt": "Os estudantes conseguiam completar os principais fluxos que desenhei?",
       "page": "Intuit",
       "section": "Research",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+      "note": "Rodada 22/12/2026: ownership explícito (nós decidimos, eu desenhei)."
     },
     "intuit.research.3.test": {
       "en": "Usability testing in Maze, scripted, run and analyzed in-house.",
@@ -3574,8 +3574,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.title": {
-      "en": "What Students Told Us",
-      "pt": "O que os estudantes nos contaram",
+      "en": "What Students Said",
+      "pt": "O que os estudantes disseram",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3583,8 +3583,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.body": {
-      "en": "We read the public data, then interviewed college students, course coordinators and financial aid staff, mostly first- and second-years up to about 22. We left out high schoolers: their problems only partly overlap, minors and money add consent complexity, and our access ran through universities.",
-      "pt": "Lemos os dados públicos e depois entrevistamos universitários, coordenadores de curso e a equipe de auxílio financeiro (o financial aid office, setor da universidade que cuida de bolsas e empréstimos), principalmente alunos do primeiro e do segundo ano, até uns 22 anos. Deixamos de fora quem ainda está no ensino médio: os problemas só se sobrepõem em parte, menores de idade e dinheiro trazem questões de consentimento, e nosso acesso vinha pelas universidades.",
+      "en": "The discovery started with public data, then interviews with college students, course coordinators and financial aid staff, mostly first- and second-years up to about 22. High schoolers were left out: their problems only partly overlap, minors and money add consent complexity, and access ran through universities.",
+      "pt": "O discovery começou com dados públicos e seguiu com entrevistas com universitários, coordenadores de curso e a equipe de auxílio financeiro (o financial aid office, setor da universidade que cuida de bolsas e empréstimos), principalmente alunos do primeiro e do segundo ano, até uns 22 anos. Quem ainda está no ensino médio ficou de fora: os problemas só se sobrepõem em parte, menores de idade e dinheiro trazem questões de consentimento, e o acesso vinha pelas universidades.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3592,8 +3592,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.label.heard": {
-      "en": "What we heard",
-      "pt": "O que ouvimos",
+      "en": "What came up",
+      "pt": "O que apareceu",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3601,8 +3601,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.label.changed": {
-      "en": "What we did",
-      "pt": "O que fizemos",
+      "en": "What changed",
+      "pt": "O que mudou",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3619,8 +3619,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.1.changed": {
-      "en": "We took out badges and mandatory lessons, and kept notifications calm.",
-      "pt": "Tiramos emblemas e lições obrigatórias e mantivemos as notificações calmas.",
+      "en": "Badges and mandatory lessons came out; notifications stayed calm.",
+      "pt": "Emblemas e lições obrigatórias saíram, e as notificações ficaram calmas.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3655,8 +3655,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.3.changed": {
-      "en": "We moved to short videos grouped in modules, with no required order.",
-      "pt": "Passamos para vídeos curtos agrupados em módulos, sem ordem obrigatória.",
+      "en": "Content moved to short videos grouped in modules, with no required order.",
+      "pt": "O conteúdo passou a ser vídeos curtos agrupados em módulos, sem ordem obrigatória.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3664,8 +3664,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.4.heard": {
-      "en": "Confidence didn't match practice. Many said their parents had taught them, while financial aid staff told us students often arrive late and treat lump-sum aid as if it lasts longer than it does.",
-      "pt": "A confiança não batia com a prática. Muitos diziam que os pais já tinham ensinado, enquanto a equipe de auxílio financeiro nos contou que os alunos costumam chegar tarde e tratar o dinheiro recebido de uma vez como se durasse mais do que dura.",
+      "en": "Confidence didn't match practice. Many said their parents had taught them, while financial aid staff said students often arrive late and treat lump-sum aid as if it lasts longer than it does.",
+      "pt": "A confiança não batia com a prática. Muitos diziam que os pais já tinham ensinado, enquanto a equipe de auxílio financeiro disse que os alunos costumam chegar tarde e tratar o dinheiro recebido de uma vez como se durasse mais do que dura.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3691,8 +3691,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.5.changed": {
-      "en": "We kept the default and added an optional sequential path.",
-      "pt": "Mantivemos o padrão e abrimos um caminho sequencial opcional.",
+      "en": "The default stayed, with an optional sequential path added.",
+      "pt": "O padrão ficou, com um caminho sequencial opcional.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
@@ -3718,13 +3718,13 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.3.proposal": {
-      "en": "Short videos grouped into modules, with no required order and no placement test, plus a content section inside the app that surfaces a short explanation when something happens in the student's account.",
-      "pt": "Vídeos curtos agrupados em módulos, sem ordem obrigatória e sem teste de nível, mais uma seção de conteúdo dentro do app que mostra uma explicação curta quando algo acontece na conta do estudante.",
+      "en": "Short videos grouped into modules, with no required order and no placement test, plus a content section inside the app that surfaces a short explanation when something happens in the student's account. I designed the Learn interface around it.",
+      "pt": "Vídeos curtos agrupados em módulos, sem ordem obrigatória e sem teste de nível, mais uma seção de conteúdo dentro do app que mostra uma explicação curta quando algo acontece na conta do estudante. Eu desenhei a interface do Learn em torno disso.",
       "page": "Intuit",
       "section": "Decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+      "note": "Rodada 22/12/2026: ownership explícito (nós decidimos, eu desenhei)."
     },
     "intuit.decisions.3.argument": {
       "en": "Information is free, so value comes from relevance and context. The cost: students who don't know what they don't know, which is why suggestions are contextual.",
@@ -3736,13 +3736,13 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.4.title": {
-      "en": "A Design System Built to Adapt",
-      "pt": "Um design system feito para se adaptar",
+      "en": "I Built a Design System to Adapt",
+      "pt": "Construí um design system para se adaptar",
       "page": "Intuit",
       "section": "Decisions",
       "status": "revisar",
       "figma": "abrir",
-      "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
+      "note": "Rodada 22/12/2026: ownership explícito (nós decidimos, eu desenhei)."
     },
     "intuit.decisions.4.problem": {
       "en": "A design system has to hold up when what the team knows keeps changing.",
@@ -3754,8 +3754,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.decisions.4.proposal": {
-      "en": "I created the design system and worked through it with our tech team and Intuit's tech team, while the Design Lead led the conversations with the client. Discovery shaped its first version. Later in the project, a new brand identity arrived from elsewhere in the program and two more designers joined for visual and motion work. I kept leading the UI.",
-      "pt": "Criei o design system e o discuti com o nosso time técnico e com o time técnico da Intuit, enquanto o Design Lead conduzia as conversas com o cliente. O discovery moldou a primeira versão. Mais adiante no projeto, uma nova identidade de marca chegou de outra frente do programa e mais dois designers entraram para o visual e o motion. Eu continuei liderando a UI.",
+      "en": "I created the design system and worked through it with the tech team and Intuit's tech team, while the Design Lead led the conversations with the client. Discovery shaped its first version. Later in the project, a new brand identity arrived from elsewhere in the program and two more designers joined for visual and motion work. I kept leading the UI.",
+      "pt": "Criei o design system e o discuti com o time técnico e com o time técnico da Intuit, enquanto o Design Lead conduzia as conversas com o cliente. O discovery moldou a primeira versão. Mais adiante no projeto, uma nova identidade de marca chegou de outra frente do programa e mais dois designers entraram para o visual e o motion. Eu continuei liderando a UI.",
       "page": "Intuit",
       "section": "Decisions",
       "status": "revisar",
@@ -3817,8 +3817,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.open.5": {
-      "en": "Whether patterns across years of study hold for the same people over time. We did not follow anyone.",
-      "pt": "Se os padrões entre os anos de curso valem para as mesmas pessoas ao longo do tempo. Não acompanhamos ninguém.",
+      "en": "Whether patterns across years of study hold for the same people over time. The study did not follow anyone over time.",
+      "pt": "Se os padrões entre os anos de curso valem para as mesmas pessoas ao longo do tempo. O estudo não acompanhou ninguém ao longo do tempo.",
       "page": "Intuit",
       "section": "Open questions",
       "status": "revisar",
@@ -3826,8 +3826,8 @@
       "note": "Rodada 22/12/2026: EN e PT alinhados (sem travessões, contribuição esclarecida)."
     },
     "intuit.findings.contribution": {
-      "en": "The Design Lead and I did the discovery, and the Design Lead ran most of the student interviews. I did the desk research on student loans, credit score and how students relate to money, so we started with context. In the interviews, I helped write the structured part of the guide and asked follow-up questions when something came up that we hadn't mapped.",
-      "pt": "O Design Lead e eu fizemos o discovery, e o Design Lead conduziu a maior parte das entrevistas com estudantes. Fiz a pesquisa de gabinete sobre empréstimos estudantis, score de crédito e a relação dos estudantes com o dinheiro, para começarmos com contexto. Nas entrevistas, ajudei a escrever a parte estruturada do roteiro e fiz perguntas de aprofundamento quando surgia algo que não tínhamos mapeado.",
+      "en": "The Design Lead and I did the discovery, and the Design Lead ran most of the student interviews. I did the desk research on student loans, credit score and how students relate to money, so the work started with context. In the interviews, I helped write the structured part of the guide and asked follow-up questions when something came up that hadn't been mapped.",
+      "pt": "O Design Lead e eu fizemos o discovery, e o Design Lead conduziu a maior parte das entrevistas com estudantes. Fiz a pesquisa de gabinete sobre empréstimos estudantis, score de crédito e a relação dos estudantes com o dinheiro, para o trabalho começar com contexto. Nas entrevistas, ajudei a escrever a parte estruturada do roteiro e fiz perguntas de aprofundamento quando surgia algo que não estava mapeado.",
       "page": "Intuit",
       "section": "Findings",
       "status": "revisar",
