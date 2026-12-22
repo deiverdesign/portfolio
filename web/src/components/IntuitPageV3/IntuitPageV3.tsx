@@ -1,7 +1,10 @@
 import { CaseContextV3 } from "@/components/CaseContextV3/CaseContextV3";
+import { CaseCultureV3 } from "@/components/CaseCultureV3/CaseCultureV3";
 import { CaseDecisionsV3 } from "@/components/CaseDecisionsV3/CaseDecisionsV3";
+import { CaseFindingsV3 } from "@/components/CaseFindingsV3/CaseFindingsV3";
 import { CaseHeroV3 } from "@/components/CaseHeroV3/CaseHeroV3";
 import { CaseMetaRowV3 } from "@/components/CaseMetaRowV3/CaseMetaRowV3";
+import { CaseOpenQuestionsV3 } from "@/components/CaseOpenQuestionsV3/CaseOpenQuestionsV3";
 import { CaseOutcomeV3 } from "@/components/CaseOutcomeV3/CaseOutcomeV3";
 import { CaseReflectionV3 } from "@/components/CaseReflectionV3/CaseReflectionV3";
 import { CaseValidationV3 } from "@/components/CaseValidationV3/CaseValidationV3";
@@ -12,13 +15,14 @@ import { RESUME_HREF } from "@/components/NavBar/constants";
 import type { Locale } from "@/content/i18n";
 import { getCopy, type CopyKey } from "@/content/site-copy";
 import { INTUIT_ASSETS } from "@/content/intuit-assets";
+import { INTUIT_CULTURE_PT } from "@/content/intuit-culture-pt";
 
 export interface IntuitPageV3Props {
   locale: Locale;
 }
 
 const LINKEDIN_HREF = "https://linkedin.com/in/deiverbrito";
-const TAG_KEYS = ["shared.tags.design-systems", "shared.tags.research", "shared.tags.financial-education"] as const;
+const TAG_KEYS = ["shared.tags.research", "shared.tags.design-systems", "shared.tags.financial-education"] as const;
 // Figma 1907:8578 — card protegido do Aster no Next da Intuit. É um
 // gradiente de três stops, distinto do tratamento usado no card da Home.
 const ASTER_CARD_BACKGROUND =
@@ -93,18 +97,41 @@ export function IntuitPageV3({ locale }: IntuitPageV3Props) {
             },
           ]}
         />
+        <CaseFindingsV3
+          eyebrow={getCopy(locale, "intuit.findings.eyebrow")}
+          title={getCopy(locale, "intuit.findings.title")}
+          body={getCopy(locale, "intuit.findings.body")}
+          contribution={getCopy(locale, "intuit.findings.contribution")}
+          heardLabel={getCopy(locale, "intuit.findings.label.heard")}
+          changedLabel={getCopy(locale, "intuit.findings.label.changed")}
+          items={([1, 2, 3, 4, 5] as const).map((index) => ({
+            heard: getCopy(locale, `intuit.findings.${index}.heard` as CopyKey),
+            changed: getCopy(locale, `intuit.findings.${index}.changed` as CopyKey),
+          }))}
+        />
+        {locale === "pt" && (
+          <CaseCultureV3
+            eyebrow={INTUIT_CULTURE_PT.eyebrow}
+            title={INTUIT_CULTURE_PT.title}
+            intro={INTUIT_CULTURE_PT.intro}
+            contextLabel={INTUIT_CULTURE_PT.contextLabel}
+            items={INTUIT_CULTURE_PT.items}
+          />
+        )}
         <CaseDecisionsV3
           locale={locale}
           eyebrow={getCopy(locale, "shared.case.decisions.eyebrow")}
           title={getCopy(locale, "intuit.decisions.title")}
-          items={([1, 2] as const).map((index) => ({
+          items={([1, 2, 3, 4] as const).map((index) => ({
             title: getCopy(locale, `intuit.decisions.${index}.title` as CopyKey),
             problem: getCopy(locale, `intuit.decisions.${index}.problem` as CopyKey),
             proposal: getCopy(locale, `intuit.decisions.${index}.proposal` as CopyKey),
             argument: getCopy(locale, `intuit.decisions.${index}.argument` as CopyKey),
-            media: index === 1 ? INTUIT_ASSETS.decisions.phones : INTUIT_ASSETS.decisions.typeScale,
+            media: INTUIT_ASSETS.decisions.phones,
           }))}
-          mediaThumbnails={[INTUIT_ASSETS.decisions.tokens, INTUIT_ASSETS.decisions.typeScale]}
+          // Imagens do sistema (tokens, escala tipográfica) saem daqui: o sistema
+          // é a 4ª decisão e aparece no Outcome, não no topo da seção.
+          showThumbnails={false}
         />
         <CaseValidationV3
           eyebrow={getCopy(locale, "intuit.research.eyebrow")}
@@ -137,6 +164,14 @@ export function IntuitPageV3({ locale }: IntuitPageV3Props) {
               style={{ width: "100%", height: "100%", objectFit: "cover", borderRadius: "var(--radius-sm)" }}
             />
           }
+        />
+        <CaseOpenQuestionsV3
+          eyebrow={getCopy(locale, "shared.case.open-questions.eyebrow")}
+          title={getCopy(locale, "intuit.open.title")}
+          items={[
+            ...([1, 2, 3, 4, 5] as const).map((index) => getCopy(locale, `intuit.open.${index}` as CopyKey)),
+            ...(locale === "pt" ? [INTUIT_CULTURE_PT.openExtra] : []),
+          ]}
         />
         <CaseReflectionV3
           eyebrow={getCopy(locale, "shared.case.reflection.eyebrow")}

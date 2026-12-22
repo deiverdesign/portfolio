@@ -1,0 +1,108 @@
+.section {
+  padding: var(--space-layout-400) var(--space-900);
+}
+
+@media (max-width: 1023px) {
+  .section {
+    padding: var(--space-layout-400) var(--space-600);
+  }
+}
+
+.inner {
+  max-width: 1348px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-800);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  max-width: 720px;
+}
+
+.title {
+  margin: 0;
+  margin-top: var(--space-500);
+  font-family: var(--font-family-editorial);
+  font-weight: var(--font-weight-editorial-light);
+  font-size: var(--font-size-display-page);
+  line-height: var(--line-height-display-page);
+  color: var(--color-foreground-neutral-stronger);
+}
+
+.body {
+  margin: 0;
+  margin-top: var(--space-layout-100);
+  color: var(--color-foreground-neutral-stronger);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body-default);
+  line-height: 1.6;
+}
+
+.contribution {
+  margin: 0;
+  margin-top: var(--space-500);
+  color: var(--color-foreground-neutral-default);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body-default);
+  line-height: 1.6;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-border-neutral-subtle);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-600);
+  padding: var(--space-800) 0;
+  border-bottom: 1px solid var(--color-border-neutral-subtle);
+}
+
+@media (min-width: 1024px) {
+  .item {
+    grid-template-columns: 1.4fr 1fr;
+    gap: var(--space-900);
+  }
+}
+
+.heard,
+.changed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-300);
+}
+
+.label {
+  font-family: var(--font-family-data);
+  font-size: var(--font-size-meta-label);
+  font-weight: var(--font-weight-meta-label);
+  letter-spacing: var(--letter-spacing-meta-label);
+  text-transform: uppercase;
+  color: var(--color-foreground-neutral-default);
+}
+
+.lead {
+  margin: 0;
+  font-family: var(--font-family-body);
+  font-weight: 600;
+  font-size: var(--font-size-heading-section);
+  line-height: var(--line-height-heading-section);
+  color: var(--color-foreground-neutral-default);
+}
+
+.value {
+  margin: 0;
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body-default);
+  line-height: var(--line-height-body-default);
+  color: var(--color-foreground-neutral-default);
+}
