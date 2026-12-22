@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const CATALOG_PATH = fileURLToPath(
-  new URL("../src/content/site-copy.generated.json", import.meta.url)
+  new URL("../src/content/site-copy.json", import.meta.url)
 );
 const VALID_STATUSES = new Set(["aprovado", "revisar", "decidir"]);
 const KEY_PATTERN = /^[a-z0-9]+(?:[._-][a-z0-9]+)*$/;
@@ -18,9 +18,6 @@ if (catalog.schemaVersion !== 1) fail("schemaVersion do catálogo deve ser 1.");
 if (!catalog.entries || typeof catalog.entries !== "object") fail("entries ausente.");
 
 const entries = Object.entries(catalog.entries);
-if (catalog.source?.entryCount !== entries.length) {
-  fail(`entryCount declara ${catalog.source?.entryCount}, mas há ${entries.length} entradas.`);
-}
 
 const statuses = {};
 for (const [key, entry] of entries) {

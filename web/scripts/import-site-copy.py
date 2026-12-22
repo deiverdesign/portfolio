@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Convert the approved V3 copy workbook into a deterministic JSON catalog."""
+"""DESATIVADO por padrão. A fonte oficial dos textos agora é src/content/site-copy.json.
+
+Este script converte uma planilha em JSON e SOBRESCREVE os textos do site com o
+conteúdo da planilha. Só use em emergência, com uma planilha confirmada como atual
+e passando --sobrescrever-json. Veja web/docs/site-copy.md.
+"""
 
 from __future__ import annotations
 
@@ -150,7 +155,15 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--sobrescrever-json", action="store_true")
     arguments = parser.parse_args()
+    if not arguments.sobrescrever_json:
+        print(
+            "✗ Importação desativada: o JSON é a fonte oficial dos textos (web/docs/site-copy.md). "
+            "Para forçar, use --sobrescrever-json.",
+            file=sys.stderr,
+        )
+        return 1
 
     try:
         catalog = validate_and_build(arguments.source)

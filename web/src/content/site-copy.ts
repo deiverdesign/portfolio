@@ -1,4 +1,4 @@
-import catalog from "./site-copy.generated.json";
+import catalog from "./site-copy.json";
 import type { Locale } from "./i18n";
 
 export const COPY_STATUSES = ["aprovado", "revisar", "decidir"] as const;
