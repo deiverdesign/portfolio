@@ -9,6 +9,32 @@
   background: var(--color-surface-neutral-default);
 }
 
+/* The source photograph is light behind the lower-left title. Keep the
+   folio's monogram in view and shade only the text area. */
+.visualArchiveCard picture img {
+  object-position: 50% 58%;
+}
+
+.visualArchiveCard::after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, rgb(15 12 14 / 78%));
+}
+
+.visualArchiveCard > p,
+.visualArchiveCard > div {
+  z-index: 2;
+}
+
+@media (max-width: 599px) {
+  .visualArchiveCard picture img { object-position: 55% 58%; }
+  .visualArchiveCard::after { inset-block-start: 35%; }
+}
+
+
 .container {
   display: flex;
   /* SEM margem aqui de propósito (3ª rodada, 28/09/2026, revendo o
