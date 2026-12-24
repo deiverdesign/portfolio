@@ -189,10 +189,28 @@ function getCards(locale: Locale): CaseCardDefinition[] {
       hoverTags: [...TAGS.aster],
       locked: true,
     },
+    {
+      slug: "visual-brand-work",
+      size: "small",
+      className: styles.visualArchiveCard,
+      titleLines: locale === "pt" ? ["Identidade,", "editorial e", "direção visual."] : ["Identity,", "editorial and", "visual direction."],
+      artwork: {
+        desktop: "/images/visual-brand-work/mansano-folio-source.png",
+        mobile: "/images/visual-brand-work/mansano-folio-source.png",
+      },
+      background: "#1d1d1d",
+      noiseColor: "#1d1d1d",
+      titleColor: "#fff",
+      hoverTitle: "Visual & Brand Work",
+      hoverQuote: locale === "pt" ? "Uma seleção de projetos de branding, design editorial e websites." : "A selection of branding, editorial design and website projects.",
+      mobileTitle: locale === "pt" ? "Uma coleção de branding, design editorial e websites." : "A collection of branding, editorial design and websites.",
+      hoverTags: ["Branding", "Editorial", "Web"],
+    },
   ];
 }
 
 function caseHref(locale: Locale, slug: string) {
+  if (slug === "visual-brand-work") return locale === "pt" ? "/pt/visual-brand-work" : "/visual-brand-work";
   if (slug === "enquanto-durar-a-fe") {
     return `${locale === "pt" ? "/pt" : ""}/v3/cases/${slug}`;
   }
